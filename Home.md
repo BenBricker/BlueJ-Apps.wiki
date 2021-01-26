@@ -73,8 +73,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 7.txt](https://github.com/BenBricker/BlueJ-Apps/blob/master/app05-stock/App%205%20tests(1%20to%207))   
+[Tests 8 to 17.txt](https://github.com/BenBricker/BlueJ-Apps/blob/master/app05-stock/App%205%20tests(8%20to%2017))   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
